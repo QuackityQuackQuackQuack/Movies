@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Story</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <img src="images/movielogo.png" alt="" width="150px" />
+      </div>
+      <ul>
+        <li><a href="">Home</a></li>
+        <li>
+          <a href="#">Tv Series <i class="fa-solid fa-angle-down"></i></a>
+          <div class="dropdown">
+            <a href="">Action</a>
+            <a href="">Comedy</a>
+            <a href="">Drama</a>
+            <a href="">Sci-Fi</a>
+          </div>
+        </li>
+        <li>
+          <a href="#">Movies <i class="fa-solid fa-angle-down"></i></a>
+          <div class="dropdown">
+            <a href="">Action</a>
+            <a href="">Comedy</a>
+            <a href="">Drama</a>
+            <a href="">Sci-Fi</a>
+          </div>
+        </li>
+        <li><a href="">Anime</a></li>
+      </ul>
+      <div class="top-btns">
+        <button class="login-btn">Login</button>
+        <button class="signup-btn">Sign Up</button>
+      </div>
+    </nav>
+    <header class="slider">
+      <div
+        class="slide active"
+        style="background-image: url('images/F1\ \(the\ movie\).jpg' )"
+      >
+        <div class="slide-content">
+          <div class="top-text">
+            <p><i class="fa-solid fa-star"></i>4.6</p>
+            <span style="margin-top: -20px;"></span>
+            <p>2025</p>
+            <span style="margin-top: -20px;"></span>
+            <p>2h 35m</p>
+          </div>
+        <h1>F1</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+          Ex alias,facere sunt necessitatibus quos aspernatur<br>
+          saepe eius, repudiandae, quidem sequi vero. Odio fuga<br>
+          numquam minima obcaecati adipisci quaerat magni esse!</p>
+          <button class="play"><i class="fa-solid fa-play"></i>Watch Now</button>
+          <button class="watchlist">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="slide" style="background-image: url('images/Frieren.jpg')">
+        <div class="top-text">
+            <p><i class="fa-solid fa-star"></i>4.8</p>
+            <span></span>
+            <p>2023</p>
+            <span></span>
+            <p>1 season</p>
+          </div>
+        <div class="slide-content"><h1>Frieren: Beyond Journeys End</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+          Ex alias,facere sunt necessitatibus quos aspernatur<br>
+          saepe eius, repudiandae, quidem sequi vero. Odio fuga<br>
+          numquam minima obcaecati adipisci quaerat magni esse!</p>
+        <button class="play"><i class="fa-solid fa-play"></i>Watch Now</button>
+        <button class="watchlist">Add to Watchlist</button>
+        </div>
+      </div>
+      <div class="slide" style="background-image: url('images/the\ amazing\ world\ of\ gumball.webp')">
+        <div class="top-text">
+            <p><i class="fa-solid fa-star"></i>4.8</p>
+            <span></span>
+            <p>2011</p>
+            <span></span>
+            <p>5 seasons</p>
+          </div>
+        <div class="slide-content"><h1>The Amazing World of Gumball</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+          Ex alias,facere sunt necessitatibus quos aspernatur<br>
+          saepe eius, repudiandae, quidem sequi vero. Odio fuga<br>
+          numquam minima obcaecati adipisci quaerat magni esse!</p>
+        <button class="play"><i class="fa-solid fa-play"></i>Watch Now</button>
+        <button class="watchlist">Add to Watchlist</button>
+        </div>
+      </div>
+
+      <div class="btn">
+        <button id="prev">
+          <i class="fa-solid fa-angle-left"></i>
+        </button>
+        <button id="next">
+          <i class="fa-solid fa-angle-right"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section>
+        <h2>Popular Movies</h2>
+        <div class="movie-container" id="movie-container">
+          <div class="movies">
+            <img src="images/PiecebyPiece(poster).png" alt="">
+            <div class="movie-info">
+              <h3>Piece by Piece</h3>
+              <div class="movie-desc">
+                <p>2024</p>
+                <div class="icons">
+                  <i class="fa-solid fa-heart" id="likes"></i>
+                  <p><i class="fa-solid fa-star"></i>4.3</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="movies">
+            <img src="images/thefantasticfour(poster).jpeg" alt="">
+            <div class="movie-info">
+              <h3>The Fantastic Four first steps</h3>
+              <div class="movie-desc">
+                <p>2025</p>
+                <div class="icons">
+                  <i class="fa-solid fa-heart" id="likes"></i>
+                  <p><i class="fa-solid fa-star"></i>3.9</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="movies">
+            <img src="images/TheBadGuys2(poster).jpg" alt="">
+            <div class="movie-info">
+              <h3>The Bad Guys 2</h3>
+              <div class="movie-desc">
+                <p>2025</p>
+                <div class="icons">
+                  <i class="fa-solid fa-heart" id="likes"></i>
+                  <p><i class="fa-solid fa-star"></i>4.6</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="movies">
+            <img src="images/Thetrumanshow(poster).jpg" alt="">
+            <div class="movie-info">
+              <h3>Th Truman Show</h3>
+              <div class="movie-desc">
+                <p>1998</p>
+                <div class="icons">
+                  <i class="fa-solid fa-heart" onclick="likes()"></i>
+                  <p><i class="fa-solid fa-star"></i>4.8</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>Popular Tv Series</h2>
+        <div class="movie-container" id="movie-container">
+          <div class="movies">
+            <img src="images/regularshow.jpg" alt="">
+            <div class="movie-info">
+              <h3>Regular Show</h3>
+              <div class="movie-desc">
+                <p>2010</p>
+                <div class="icons">
+                  <i class="fa-solid fa-heart" id="likes"></i>
+                  <p><i class="fa-solid fa-star"></i>4.9</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="movies">
+            <img src="images/youngsheldon.jpg" alt="">
+            <div class="movie-info">
+              <h3>Young Sheldon</h3>
+              <div class="movie-desc">
+                <p>2017</p>
+                <div class="icons">
+                  <i class="fa-solid fa-heart" id="likes"></i>
+                  <p><i class="fa-solid fa-star"></i>4.7</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="movies">
+            <img src="images/hesimpsons(poster).jpg" alt="">
+            <div class="movie-info">
+              <h3>The Simpsons</h3>
+              <div class="movie-desc">
+                <p>1989</p>
+                <div class="icons">
+                  <i class="fa-solid fa-heart" id="likes"></i>
+                  <p><i class="fa-solid fa-star"></i>4.6</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="movies">
+            <img src="images/thegoodplace(poster).jpg" alt="">
+            <div class="movie-info">
+              <h3>The Good Place</h3>
+              <div class="movie-desc">
+                <p>2016</p>
+                <div class="icons">
+                  <i class="fa-solid fa-heart" onclick="likes()"></i>
+                  <p><i class="fa-solid fa-star"></i>4.8</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

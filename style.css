@@ -1,0 +1,223 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: purple;
+  padding-right: 30px;
+}
+ul {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font: 1rem "Poppins", sans-serif;
+}
+nav ul li a {
+  color: white;
+  transition: 0.3s ease-in-out;
+}
+nav ul li a:hover {
+  color: #a20000;
+}
+nav ul li {
+  position: relative;
+}
+.signup-btn {
+  background-color: #a20000;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: 0.3s ease-in-out;
+  border: none;
+  cursor: pointer;
+}
+.login-btn {
+  background-color: transparent;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: 0.3s ease-in-out;
+  border: 1px solid white;
+  cursor: pointer;
+}
+.top-btns {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.dropdown {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 50px;
+  gap: 10px;
+  background-color: red;
+  width: 100px;
+  padding: 20px;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+  display: none;
+  z-index: 99;
+}
+
+.dropdown a:hover {
+  color: #000000;
+}
+.slider {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+.slide {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity ease-in-out 0.8s;
+}
+.slide.active {
+  opacity: 1;
+}
+.btn {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+.btn button {
+  background-color: transparent;
+  color: white;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: all ease-in-out 0.3s;
+}
+
+.slide-content > p{
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px black;
+  color: whitesmoke;
+}
+
+.slide-content h1{
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px black;
+  color: white;
+  letter-spacing: 10px;
+}
+
+.play{
+  background-color: darkmagenta;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all ease-in-out 0.3s;
+}
+
+.top-text{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+}
+
+.top-text span{
+  width: 5px;
+  height: 5px;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.top-text i{
+  color: yellow;
+}
+
+.watchlist{
+  background-color: rgb(194, 135, 56);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all ease-in-out 0.3s;
+}
+
+.movies img{
+  width: 250px;
+  height: 350px;
+}
+
+.movie-desc{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.movie-info{
+  font-size: 1.1rem;
+}
+
+.movie-container{
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  overflow-x: auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.movies .icons{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+main{
+  background-color: black;
+  color: white;
+  padding: 50px 0;
+}
+
+.movies .icons .fa-star{
+  color: gold;
+}
+
+.movies{
+  transition: all ease-in-out 0.3s;
+}
+
+.movies:hover{
+  transform: scale(1.1);
+}
+
+#likes{
+  cursor: pointer;
+}
+
+.red{
+  color: red;
+}
+
+main h2{
+  text-align: center;
+  margin-bottom: 30px;
+}
